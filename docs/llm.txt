@@ -1,0 +1,4 @@
+Large Language Models (LLMs) are neural networks trained on vast amounts
+of text data. They predict the next token in a sequence and are used in
+chatbots, summarization, and question answering systems.
+

@@ -1,0 +1,4 @@
+Artificial Intelligence (AI) refers to systems that can perform tasks
+that normally require human intelligence. Examples include reasoning,
+learning, decision-making, and language understanding.
+
